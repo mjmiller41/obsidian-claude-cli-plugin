@@ -22,7 +22,7 @@ The plugin spawns `engine/engine.ts` per turn. The engine runs the Agent SDK wit
 `canUseTool` callback: it `decide()`s each tool → auto-allow, or emit a `permission_request`
 and block until the modal returns a decision (Approve / Deny-with-reason). Autonomy level is
 in **Settings → Claude Chat**. The plugin strips `CLAUDE_CODE_*` env vars when spawning so the
-engine is always a clean top-level session (a *child* session bypasses permission prompts).
+engine is always a clean top-level session (a _child_ session bypasses permission prompts).
 
 ## Requirements
 
@@ -42,8 +42,9 @@ ln -s ~/Code/obsidian-claude-chat "<YOUR_VAULT>/.obsidian/plugins/claude-chat"
 ```
 
 Then in Obsidian:
+
 1. **Settings → Community plugins** → turn **off** Restricted Mode (if on).
-2. Find **“Claude Chat (spike)”** in *Installed plugins* → toggle it **on**.
+2. Find **“Claude Chat (spike)”** in _Installed plugins_ → toggle it **on**.
    (If it doesn't appear, click the refresh-installed-plugins icon, or restart Obsidian.)
 3. Open it: the **message-square ribbon icon** on the left, or command palette → **“Open Claude Chat”**.
 
@@ -78,4 +79,3 @@ To add **tools + the approval gate**, the next step swaps the bare CLI for eithe
 **Agent SDK** (`canUseTool`/`onElicitation`/`onUserDialog` — the callbacks we already wired
 in `assistant-board/src/runner.ts`) or the CLI's `--permission-prompt-tool`, surfacing
 approvals as Obsidian modals. After that: **cards-as-notes** + a board view.
-# obsidian-claude-cli-plugin

@@ -1,0 +1,9 @@
+{
+  "id": "claude-chat",
+  "name": "Claude Chat (spike)",
+  "version": "0.0.5",
+  "minAppVersion": "1.5.0",
+  "description": "Engine spike: a VS Code-style sidebar chat that runs your local Claude inside the current vault and streams the reply.",
+  "author": "assistant-board spike",
+  "isDesktopOnly": true
+}

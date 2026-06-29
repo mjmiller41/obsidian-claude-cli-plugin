@@ -1,0 +1,10 @@
+# engine dependencies (run `cd engine && npm install`)
+engine/node_modules/
+
+# local engine debug log
+engine/engine.log
+
+# Obsidian per-vault plugin settings (written into the plugin dir at runtime)
+data.json
+
+.DS_Store
